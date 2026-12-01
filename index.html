@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca PokéAPI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Pokédex</h1>
+    
+    <form id="search-form">
+      <input 
+        type="text" 
+        id="pokemon-input" 
+        placeholder="Nome ou número (ex: 372 ou shelgon)" 
+        required
+      >
+      <button type="submit">Buscar</button>
+    </form>
+
+    <div id="pokemon-card" class="card hidden">
+      <img id="pokemon-img" src="" alt="Imagem do Pokémon">
+      <h2 id="pokemon-name"></h2>
+      <p id="pokemon-id"></p>
+      <p id="pokemon-types"></p>
+    </div>
+
+    <p id="error-msg" class="error hidden">Pokémon não encontrado!</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
